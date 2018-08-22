@@ -24,5 +24,7 @@ Descomprimir y ejecutar Eclipse.
 
 Nota: Tener en cuenta que para este proyecto se utilizo la libreria Tesseract OCR directamente con el ejecutable construido para sistema operativo Windows (tesseract.exe). Esto es, en el **\src\Clases\Reconocedor.cpp** se invoca a **tesseract.exe**:
 `system("tesseract imgPatente.jpg out -psm 7 -l lgf");` 
-Si ud. esta utilizando otro sistema operativo debe cambiar el ejecutable correspondiente.
+Si ud. esta utilizando otro sistema operativo debe cambiar el [ejecutable ](https://github.com/tesseract-ocr/tesseract/wiki/Downloads) correspondiente.
+
+
 
