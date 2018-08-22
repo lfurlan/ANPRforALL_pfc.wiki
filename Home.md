@@ -4,4 +4,9 @@ ANPRforALL es una librería de reconocimiento automático de números de patente
 ## Tecnologías utilizadas 
 En la realización de este proyecto se utilizó tecnologías Open Source. Se utilizó el IDE Eclipse, la biblioteca OpenCV para el procesamiento digital de imágenes y el motor OCR Tesseract para el reconocimiento de los caracteres.
 
-
+## Métodos de procesamiento digital de imágenes empleados
+El diseño de esta librería se basó en los siguientes métodos, los mismos son presentados según la etapa de procesamiento del sistema en la cual se encuentran:
+1. Preprocesamiento: escalado de imagen, normalización de iluminación (transformada Gamma).
+2. Localización de la patente: operaciones morfológicas de Top-Hat o Bottom-Hat, umbralización Otsu, filtro de mediana y análisis estadísticos (proyecciones verticales y horizontales). 
+3. Segmentación de los caracteres: detección de bordes Canny, transformada Hough, transformación de perspectiva, operaciones morfológicas de Top-Hat o Bottom-Hat, umbralización Otsu y análisis estadísticos (proyecciones verticales y horizontales).
+4. Reconocimiento de caracteres: detección de cortornos y aproximación poligonal (entre otros algoritmos utilizados por la librería Tesseract OCR).
